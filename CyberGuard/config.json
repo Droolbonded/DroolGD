@@ -1,0 +1,86 @@
+{
+  "app": {
+    "name": "DroolGD",
+    "version": "1.0.0",
+    "description": "Cybersecurity Analysis Platform",
+    "author": "DroolGD Security"
+  },
+  "monitoring": {
+    "cpu_threshold": 80,
+    "memory_threshold": 85,
+    "disk_threshold": 90,
+    "refresh_interval": 5,
+    "auto_refresh": true
+  },
+  "network": {
+    "suspicious_ports": [4444, 1337, 31337, 12345, 54321, 6666, 6667, 6668, 6669, 1234, 9999],
+    "dangerous_ports": [23, 21, 135, 139, 445, 3389, 5900],
+    "scan_timeout": 3,
+    "monitor_dns": true
+  },
+  "malware": {
+    "known_malware_names": [
+      "netcat", "nc.exe", "mimikatz", "meterpreter", "payload", "backdoor",
+      "keylogger", "trojan", "rootkit", "ransomware", "cryptominer", "xmrig",
+      "coinhive", "minerd", "cpuminer"
+    ],
+    "suspicious_paths": [
+      "/tmp", "/var/tmp", "/dev/shm", "C:\\Temp", "C:\\Windows\\Temp",
+      "C:\\Users\\Public", "AppData\\Local\\Temp"
+    ],
+    "suspicious_extensions": [
+      ".exe", ".bat", ".cmd", ".vbs", ".ps1", ".sh", ".bin", ".elf",
+      ".scr", ".pif", ".com", ".jar", ".js", ".jse", ".wsf", ".wsh"
+    ],
+    "virustotal_api_key": "",
+    "use_virustotal": false
+  },
+  "alerts": {
+    "email_enabled": false,
+    "email_smtp": "smtp.gmail.com",
+    "email_port": 587,
+    "email_sender": "",
+    "email_password": "",
+    "email_recipient": "",
+    "sound_enabled": false,
+    "desktop_notify": true,
+    "log_alerts": true,
+    "severity_threshold": "WARNING"
+  },
+  "reporting": {
+    "output_dir": "reports",
+    "auto_report": false,
+    "report_format": "html",
+    "include_charts": true,
+    "max_history": 100
+  },
+  "database": {
+    "path": "database/cyberguard.db",
+    "max_records": 10000
+  },
+  "logging": {
+    "log_dir": "logs",
+    "log_file": "scan_history.log",
+    "max_size_mb": 50,
+    "backup_count": 5,
+    "level": "INFO"
+  },
+  "anomaly_detection": {
+    "model_path": "models/anomaly_model.pkl",
+    "contamination": 0.1,
+    "retrain_interval_hours": 24,
+    "min_samples": 50
+  },
+  "web_dashboard": {
+    "host": "0.0.0.0",
+    "port": 5000,
+    "debug": false,
+    "secret_key": "droolGD-secret-key-change-in-production",
+    "token_expiry_hours": 24
+  },
+  "security": {
+    "require_root": false,
+    "encrypt_logs": false,
+    "sanitize_inputs": true
+  }
+}

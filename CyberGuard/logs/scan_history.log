@@ -1,0 +1,40 @@
+2026-05-25 15:01:53 [INFO] droolGD: Database initialized.
+2026-05-25 15:02:02 [INFO] droolGD: Database initialized.
+2026-05-25 15:02:04 [INFO] droolGD: Database initialized.
+2026-05-25 15:02:11 [INFO] droolGD: Database initialized.
+2026-05-25 15:02:13 [INFO] droolGD: Database initialized.
+2026-05-25 15:02:14 [INFO] droolGD: Database initialized.
+2026-05-25 15:02:50 [INFO] droolGD: Database initialized.
+2026-05-25 15:03:36 [INFO] droolGD: Database initialized.
+2026-05-25 15:03:37 [ERROR] droolGD: Unhandled error: [Errno 32] Broken pipe
+Traceback (most recent call last):
+  File "/home/runner/workspace/CyberGuard/main.py", line 476, in main
+    run(args)
+  File "/home/runner/workspace/CyberGuard/main.py", line 210, in run
+    nm.display_port_scan()
+  File "/home/runner/workspace/CyberGuard/modules/network_monitor.py", line 278, in display_port_scan
+    print(tabulate(rows, headers=["Port", "Service"], tablefmt="fancy_grid"))
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/colorama/ansitowin32.py", line 47, in write
+    self.__convertor.write(text)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/colorama/ansitowin32.py", line 177, in write
+    self.write_and_convert(text)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/colorama/ansitowin32.py", line 205, in write_and_convert
+    self.write_plain_text(text, cursor, len(text))
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/colorama/ansitowin32.py", line 210, in write_plain_text
+    self.wrapped.write(text[start:end])
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/colorama/ansitowin32.py", line 47, in write
+    self.__convertor.write(text)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/colorama/ansitowin32.py", line 177, in write
+    self.write_and_convert(text)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/colorama/ansitowin32.py", line 205, in write_and_convert
+    self.write_plain_text(text, cursor, len(text))
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/colorama/ansitowin32.py", line 211, in write_plain_text
+    self.wrapped.flush()
+BrokenPipeError: [Errno 32] Broken pipe
+2026-05-25 15:03:38 [INFO] droolGD: Database initialized.
+2026-05-25 15:09:38 [INFO] droolGD: Database initialized.
+2026-05-25 15:13:51 [INFO] droolGD: Database initialized.
+2026-05-25 15:37:32 [INFO] droolGD: Database initialized.
+2026-05-25 15:37:33 [INFO] droolGD: Database initialized.
+2026-05-25 15:37:34 [INFO] droolGD: Database initialized.
+2026-05-25 15:37:41 [INFO] droolGD: Database initialized.
